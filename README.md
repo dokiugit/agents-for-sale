@@ -1,0 +1,15 @@
+# Agents for Sale — AI Agent Siap Pakai (Bahasa Indonesia)
+
+Agent AI kecil, fokus satu masalah, bisa dicoba demonya sebelum beli.
+Order/tanya: buka **Issue** di repo ini (sebut nama agent-nya).
+Pembayaran: QRIS/transfer (Indonesia) atau FET/USDC untuk versi
+Agentverse/ASI:One. Harga di bawah harga perkenalan.
+
+| Agent | Untuk siapa | Harga | Detail |
+|---|---|---|---|
+| [Pajak UMKM Assistant](pajak-umkm.md) | UMKM/warung/toko online | Rp25–50rb/bln pendampingan, atau 0,1 FET/laporan di Agentverse | Hitung PPh final 0,5% PP 20/2026 + kuota bebas Rp500jt + panduan setor Coretax |
+| [CCTV Guard](cctv-guard.md) | Rumah, toko, gudang, kos | Rp50–150rb/bln/kamera, atau 0,1 FET/laporan di Agentverse | Deteksi orang/gerakan, alert, ringkasan aman/perlu cek, frame diproses lokal |
+
+Kejujuran: batas tiap agent ditulis di halaman detailnya. Demo gratis
+dulu, bayar hanya kalau cocok. Agentverse/ASI:One listing menyusul —
+halaman ini listing publik resmi sementara.
