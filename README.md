@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Model Pajak ID + Kalkulator UMKM](model-pajak.md) | UMKM, staf pajak/keuangan, developer | **Rp99.000 sekali bayar** | Adapter LoRA lokal + kalkulator deterministik UMKM + dataset & script latih |
 | [Pajak UMKM Assistant](pajak-umkm.md) | UMKM/warung/toko online | Rp25–50rb/bln pendampingan, atau 0,1 FET/laporan di Agentverse | Hitung PPh final 0,5% PP 20/2026 + kuota bebas Rp500jt + panduan setor Coretax |
 | [CCTV Guard](cctv-guard.md) | Rumah, toko, gudang, kos | Rp50–150rb/bln/kamera, atau 0,1 FET/laporan di Agentverse | Deteksi orang/gerakan, alert, ringkasan aman/perlu cek, frame diproses lokal |
 
