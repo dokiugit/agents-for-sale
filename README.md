@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Dana Darurat & Target Tabungan](dana-darurat.md) | Karyawan/freelance yang mau dana darurat cukup | Gratis hitung dasar; Rp25rb/rencana nabung 12 bulan, atau 0,1 FET di Agentverse | Target 3-12 bulan pengeluaran + kekurangan + estimasi tercapai + mode target tabungan |
 | [Hitung KPR — Simulasi Cicilan & Total Bunga](hitung-kpr.md) | Calon pembeli rumah/KPR | Gratis simulasi dasar; Rp25rb/laporan banding 3 skenario, atau 0,1 FET di Agentverse | Cicilan anuitas + total bunga + dana awal + rasio cicilan/gaji 30% |
 | [Hitung Pesangon PHK — PP 35/2021](hitung-pesangon.md) | Karyawan di-PHK / kontrak habis | Gratis cek dasar; Rp15rb/laporan + banding tawaran perusahaan, atau 0,1 FET di Agentverse | Pesangon Pasal 40 + UPMK + penggantian hak + kompensasi PKWT |
 | [Hitung Zakat — Maal, Penghasilan, Emas, Fitrah](hitung-zakat.md) | Muslim yang mau cek wajib zakat | Gratis cek dasar; Rp15rb/laporan 1 keluarga, atau 0,1 FET di Agentverse | Nisab 85 gram emas + zakat 2,5% maal/penghasilan/emas + fitrah |
