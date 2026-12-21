@@ -8,6 +8,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
 | [Pantau Harga Pesaing Tokopedia](pantau-harga-tokopedia.md) | UMKM/seller marketplace | Rp49rb/laporan kategori; Rp149rb/bln pantauan mingguan | Rentang + median harga listing publik, posisi harga Anda, rekomendasi harga jual |
+| [Rate Freelance — Tarif Minimum, Jangan Kemurahan](rate-freelance.md) | Freelancer/desainer/programmer/konsultan | Gratis hitung dasar; Rp25rb/paket rate card + template nego, atau 0,1 FET di Agentverse | Tarif minimum per jam dari target bersih + jam billable + biaya + cadangan pajak; cek tawaran klien layak atau nego |
 | [Dana Darurat & Target Tabungan](dana-darurat.md) | Karyawan/freelance yang mau dana darurat cukup | Gratis hitung dasar; Rp25rb/rencana nabung 12 bulan, atau 0,1 FET di Agentverse | Target 3-12 bulan pengeluaran + kekurangan + estimasi tercapai + mode target tabungan |
 | [Hitung KPR — Simulasi Cicilan & Total Bunga](hitung-kpr.md) | Calon pembeli rumah/KPR | Gratis simulasi dasar; Rp25rb/laporan banding 3 skenario, atau 0,1 FET di Agentverse | Cicilan anuitas + total bunga + dana awal + rasio cicilan/gaji 30% |
 | [Hitung Pesangon PHK — PP 35/2021](hitung-pesangon.md) | Karyawan di-PHK / kontrak habis | Gratis cek dasar; Rp15rb/laporan + banding tawaran perusahaan, atau 0,1 FET di Agentverse | Pesangon Pasal 40 + UPMK + penggantian hak + kompensasi PKWT |
