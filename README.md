@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Hitung Lembur — Upah Lembur PP 35/2021](hitung-lembur.md) | Karyawan yang sering lembur | Gratis hitung dasar; Rp25rb/rekap sebulan + template protes slip gaji, atau 0,1 FET di Agentverse | Upah sejam 1/173 + tier 1,5x/2x hari kerja, 2x/3x/4x hari libur (5 & 6 hari kerja) + estimasi sebulan |
 | [Riset Pasar & Kompetitor Kilat](riset-pasar-kilat.md) | UMKM/calon seller | Rp39rb/laporan topik; Rp99rb/bln pantauan mingguan | Kompetitor tersering muncul, kata kunci pasar, rentang+median harga dari pencarian web publik |
 | [Pantau Harga Pesaing Tokopedia](pantau-harga-tokopedia.md) | UMKM/seller marketplace | Rp49rb/laporan kategori; Rp149rb/bln pantauan mingguan | Rentang + median harga listing publik, posisi harga Anda, rekomendasi harga jual |
 | [Rate Freelance — Tarif Minimum, Jangan Kemurahan](rate-freelance.md) | Freelancer/desainer/programmer/konsultan | Gratis hitung dasar; Rp25rb/paket rate card + template nego, atau 0,1 FET di Agentverse | Tarif minimum per jam dari target bersih + jam billable + biaya + cadangan pajak; cek tawaran klien layak atau nego |
