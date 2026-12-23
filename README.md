@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Hitung BPJS — Cek Potongan Slip Gaji](hitung-bpjs.md) | Karyawan penerima upah | Gratis hitung dasar; Rp25rb/audit slip setahun + template tanya HRD, atau 0,1 FET di Agentverse | Potongan karyawan Kesehatan 1% (dasar maks 12jt) + JHT 2% + JP 1% (dasar maks Rp11.086.300) vs bagian perusahaan + banding slip |
 | [Hitung Lembur — Upah Lembur PP 35/2021](hitung-lembur.md) | Karyawan yang sering lembur | Gratis hitung dasar; Rp25rb/rekap sebulan + template protes slip gaji, atau 0,1 FET di Agentverse | Upah sejam 1/173 + tier 1,5x/2x hari kerja, 2x/3x/4x hari libur (5 & 6 hari kerja) + estimasi sebulan |
 | [Pantau Berita Brand & Isu UMKM](pantau-berita-brand.md) | UMKM/pemilik brand | Rp29rb/laporan brand; Rp79rb/bln pantauan mingguan | Penanda isu promo/ekspansi/kenaikan harga/keluhan/regulasi dari pencarian berita publik |
 | [Riset Pasar & Kompetitor Kilat](riset-pasar-kilat.md) | UMKM/calon seller | Rp39rb/laporan topik; Rp99rb/bln pantauan mingguan | Kompetitor tersering muncul, kata kunci pasar, rentang+median harga dari pencarian web publik |
