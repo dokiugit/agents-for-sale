@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Hitung Ongkir Volumetrik — Paketmu Ditagih Berapa Kg?](hitung-ongkir-volumetrik.md) | Seller online/UMKM pengirim paket | Gratis hitung dasar; Rp25rb/audit ongkir katalog + saran packing, atau 0,1 FET di Agentverse | Berat volumetrik p x l x t / 6000 (kargo /4000) vs aktual + berat ditagih + estimasi ongkir per kg |
 | [Hitung THR — THR Keagamaanmu Seharusnya Berapa?](hitung-thr.md) | Karyawan tetap/kontrak/harian lepas | Gratis hitung dasar; Rp25rb/audit THR satu perusahaan + template surat HRD/Disnaker, atau 0,1 FET di Agentverse | THR penuh vs proporsional masa kerja/12 (Permenaker 6/2016 + PP 36/2021) + banding diterima + denda telat 5% |
 | [Hitung BPJS — Cek Potongan Slip Gaji](hitung-bpjs.md) | Karyawan penerima upah | Gratis hitung dasar; Rp25rb/audit slip setahun + template tanya HRD, atau 0,1 FET di Agentverse | Potongan karyawan Kesehatan 1% (dasar maks 12jt) + JHT 2% + JP 1% (dasar maks Rp11.086.300) vs bagian perusahaan + banding slip |
 | [Hitung Lembur — Upah Lembur PP 35/2021](hitung-lembur.md) | Karyawan yang sering lembur | Gratis hitung dasar; Rp25rb/rekap sebulan + template protes slip gaji, atau 0,1 FET di Agentverse | Upah sejam 1/173 + tier 1,5x/2x hari kerja, 2x/3x/4x hari libur (5 & 6 hari kerja) + estimasi sebulan |
