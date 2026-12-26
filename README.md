@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Audit Ulasan Produk & Toko](audit-ulasan-produk.md) | Seller marketplace/UMKM | Rp29rb/laporan 1 produk/toko; Rp79rb/bln pantauan mingguan | Distribusi bintang, keluhan/pujian teratas, verdict sehat/berisiko dari ulasan Tokopedia publik |
 | [Hitung Diskon Promo — 50%+20% Itu Bukan 70%](hitung-diskon-promo.md) | Pembeli promo + seller online/UMKM | Gratis hitung dasar; Rp25rb/audit promo seller + saran cap voucher, atau 0,1 FET di Agentverse | Diskon bertingkat dari sisa harga + voucher/cashback ber-cap + cek margin dari modal |
 | [Hitung Ongkir Volumetrik — Paketmu Ditagih Berapa Kg?](hitung-ongkir-volumetrik.md) | Seller online/UMKM pengirim paket | Gratis hitung dasar; Rp25rb/audit ongkir katalog + saran packing, atau 0,1 FET di Agentverse | Berat volumetrik p x l x t / 6000 (kargo /4000) vs aktual + berat ditagih + estimasi ongkir per kg |
 | [Hitung THR — THR Keagamaanmu Seharusnya Berapa?](hitung-thr.md) | Karyawan tetap/kontrak/harian lepas | Gratis hitung dasar; Rp25rb/audit THR satu perusahaan + template surat HRD/Disnaker, atau 0,1 FET di Agentverse | THR penuh vs proporsional masa kerja/12 (Permenaker 6/2016 + PP 36/2021) + banding diterima + denda telat 5% |
