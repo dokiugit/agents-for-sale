@@ -8,6 +8,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
 | [Hitung Listrik & Token — Alat Ini Sebulan Berapa?](hitung-listrik.md) | Rumah/kos/warung/UMKM | Gratis hitung dasar; Rp25rb/audit listrik rumah/warung, atau 0,1 FET di Agentverse | Biaya alat watt x jam x tarif struk + mode token (PPJ/admin -> kWh + estimasi habis) |
+| [Banding Harga Lintas Marketplace](banding-harga-lintas-marketplace.md) | Pembeli online + seller marketplace | Rp19rb/laporan 1 produk; Rp49rb paket 5 produk | Total bayar harga+ongkir lintas marketplace, hemat vs median pasar, rekomendasi beli di mana (rating jeblok dihindari) |
 | [Detektor Promo Palsu](detektor-promo-palsu.md) | Pembeli promo + seller marketplace | Rp19rb/laporan 1 produk; Rp49rb paket 5 produk | Klaim diskon vs diskon nyata terhadap median riwayat harga Tokopedia publik, verdict promo asli/siluman |
 | [Kelola Stok — Kapan Harus Pesan Lagi?](kelola-stok.md) | UMKM/warung/seller online | Gratis hitung dasar; Rp25rb/audit stok katalog + jadwal pesan, atau 0,1 FET di Agentverse | Titik pesan ulang (ROP) + stok aman + status aman/kritis + saran jumlah pesan + EOQ |
 | [Audit Ulasan Produk & Toko](audit-ulasan-produk.md) | Seller marketplace/UMKM | Rp29rb/laporan 1 produk/toko; Rp79rb/bln pantauan mingguan | Distribusi bintang, keluhan/pujian teratas, verdict sehat/berisiko dari ulasan Tokopedia publik |
