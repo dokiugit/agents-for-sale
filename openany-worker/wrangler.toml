@@ -7,3 +7,4 @@ workers_dev = true
 #   npx wrangler secret put API_KEY
 # Deploy (free tier):
 #   npx wrangler deploy
+# deploy
