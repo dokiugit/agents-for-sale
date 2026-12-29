@@ -1,0 +1,9 @@
+name = "dokiugit-openany-agents"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# API key is a Worker SECRET, never in this file:
+#   npx wrangler secret put API_KEY
+# Deploy (free tier):
+#   npx wrangler deploy
