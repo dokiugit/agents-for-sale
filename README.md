@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Hitung BBM & Biaya Perjalanan — Berapa Liter, Berapa Rupiah?](hitung-bbm.md) | Pengendara motor/mobil, ojol, rombongan patungan | Gratis hitung dasar; Rp25rb/audit BBM kendaraan, atau 0,1 FET di Agentverse | Liter + biaya perjalanan (tol/parkir/patungan, opsi pp) + konsumsi nyata full-to-full + estimasi bulanan |
 | [Hitung Listrik & Token — Alat Ini Sebulan Berapa?](hitung-listrik.md) | Rumah/kos/warung/UMKM | Gratis hitung dasar; Rp25rb/audit listrik rumah/warung, atau 0,1 FET di Agentverse | Biaya alat watt x jam x tarif struk + mode token (PPJ/admin -> kWh + estimasi habis) |
 | [Banding Harga Lintas Marketplace](banding-harga-lintas-marketplace.md) | Pembeli online + seller marketplace | Rp19rb/laporan 1 produk; Rp49rb paket 5 produk | Total bayar harga+ongkir lintas marketplace, hemat vs median pasar, rekomendasi beli di mana (rating jeblok dihindari) |
 | [Detektor Promo Palsu](detektor-promo-palsu.md) | Pembeli promo + seller marketplace | Rp19rb/laporan 1 produk; Rp49rb paket 5 produk | Klaim diskon vs diskon nyata terhadap median riwayat harga Tokopedia publik, verdict promo asli/siluman |
