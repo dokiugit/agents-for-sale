@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Hitung Deposito & Bunga Tabungan — Bunga Bersihmu Sebenarnya Berapa?](hitung-deposito.md) | Penabung/deposan, karyawan/freelance yang mau uangnya kerja | Gratis hitung dasar; Rp25rb/rencana nabung-deposito, atau 0,1 FET di Agentverse | Bunga bruto vs bersih sesudah pajak final 20% + total terima + bunga efektif bersih + tabungan berjangka + mode target pokok |
 | [Audit Harga Toko vs Kompetitor](audit-harga-toko.md) | Seller marketplace/UMKM | Rp39rb/audit maks 20 item; Rp99rb/bln pantauan mingguan | Harga toko vs median kompetitor publik per item, kategori terlalu mahal/murah, saran harga, potensi tambahan Rp/bulan |
 | [Hitung ROAS & Iklan — Iklanmu Untung, Impas, atau Bakar Duit?](hitung-roas.md) | Seller online/UMKM yang pasang iklan | Gratis hitung dasar; Rp25rb/audit iklan seller, atau 0,1 FET di Agentverse | ROAS + laba kotor sesudah iklan + vonis untung/rugi dari margin + ROAS impas + CPA maks |
 | [Hitung BBM & Biaya Perjalanan — Berapa Liter, Berapa Rupiah?](hitung-bbm.md) | Pengendara motor/mobil, ojol, rombongan patungan | Gratis hitung dasar; Rp25rb/audit BBM kendaraan, atau 0,1 FET di Agentverse | Liter + biaya perjalanan (tol/parkir/patungan, opsi pp) + konsumsi nyata full-to-full + estimasi bulanan |
