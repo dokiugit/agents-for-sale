@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Hitung Saham — Average, Harga Impas, Untung Bersih](hitung-saham.md) | Investor/trader saham Indonesia | Gratis hitung dasar; Rp25rb/rekap portofolio, atau 0,1 FET di Agentverse | Modal sesudah fee + harga impas sesudah fee jual & pajak 0,1% + untung bersih + average + target jual |
 | [Radar Kulakan Murah](radar-kulakan-murah.md) | Reseller/dropshipper/seller marketplace | Rp29rb/laporan 1 kata kunci; Rp79rb/bln pantauan mingguan | Saring listing di bawah median pasar, laba jual lagi per unit sesudah ongkir+fee, verdict layak kulakan/tipis/lewati |
 | [Hitung Deposito & Bunga Tabungan — Bunga Bersihmu Sebenarnya Berapa?](hitung-deposito.md) | Penabung/deposan, karyawan/freelance yang mau uangnya kerja | Gratis hitung dasar; Rp25rb/rencana nabung-deposito, atau 0,1 FET di Agentverse | Bunga bruto vs bersih sesudah pajak final 20% + total terima + bunga efektif bersih + tabungan berjangka + mode target pokok |
 | [Audit Harga Toko vs Kompetitor](audit-harga-toko.md) | Seller marketplace/UMKM | Rp39rb/audit maks 20 item; Rp99rb/bln pantauan mingguan | Harga toko vs median kompetitor publik per item, kategori terlalu mahal/murah, saran harga, potensi tambahan Rp/bulan |
