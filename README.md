@@ -7,6 +7,7 @@ Agentverse/ASI:One. Harga di bawah harga perkenalan.
 
 | Agent | Untuk siapa | Harga | Detail |
 |---|---|---|---|
+| [Cek Harga Wajar Barang Bekas](cek-harga-wajar-bekas.md) | Pembeli HP/laptop/elektronik bekas | Rp19rb/laporan 1 barang; Rp49rb paket 5 barang | Tawaran penjual vs termurah/P25/median/P75 listing publik, verdict murah/wajar/mahal, harga nego saran, cek persen harga baru |
 | [Hitung Saham — Average, Harga Impas, Untung Bersih](hitung-saham.md) | Investor/trader saham Indonesia | Gratis hitung dasar; Rp25rb/rekap portofolio, atau 0,1 FET di Agentverse | Modal sesudah fee + harga impas sesudah fee jual & pajak 0,1% + untung bersih + average + target jual |
 | [Radar Kulakan Murah](radar-kulakan-murah.md) | Reseller/dropshipper/seller marketplace | Rp29rb/laporan 1 kata kunci; Rp79rb/bln pantauan mingguan | Saring listing di bawah median pasar, laba jual lagi per unit sesudah ongkir+fee, verdict layak kulakan/tipis/lewati |
 | [Hitung Deposito & Bunga Tabungan — Bunga Bersihmu Sebenarnya Berapa?](hitung-deposito.md) | Penabung/deposan, karyawan/freelance yang mau uangnya kerja | Gratis hitung dasar; Rp25rb/rencana nabung-deposito, atau 0,1 FET di Agentverse | Bunga bruto vs bersih sesudah pajak final 20% + total terima + bunga efektif bersih + tabungan berjangka + mode target pokok |
